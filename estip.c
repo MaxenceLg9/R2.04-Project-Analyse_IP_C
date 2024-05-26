@@ -33,7 +33,7 @@ int verifierEntree(const char *entree,char *adresse, int *masque) {
     sscanf(entree,"%[^/]/%2d", adresse, masque);
     int scan = sscanf(adresse,"%d.%d.%d.%d", &a, &b, &c, &d);
     if (scan != 4) {
-    	printf("Il faut 4 éléments distincts pour que l'IP soit valide\n");
+        printf("Il faut 4 éléments distincts pour que l'IP soit valide\n");
     	return 1;
     }
     if (

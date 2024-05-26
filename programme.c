@@ -49,23 +49,21 @@ int programme() {
     free(entree);
     
     if (verif == 1){
-    	printf("L'Entree n'est pas bonne \n");
+        printf("L'Entree n'est pas bonne \n");
         return 0;
     }
     else {
-    	printf("Adresse IP : %s\n", adresseIP);
-    	// Déterminer la classe de l'adresse IP
-   	printf("Classe de l'adresse IP : %c\n", determinerClasse(adresseIP));
-    
-    	// Déterminer si l'adresse IP est publique ou privée
-    	printf("Type de l'adresse IP : %s\n", determinerType(adresseIP));
-    	
-    	// Calculer l'adresse réseau et l'adresse hôte
-    	calculerAdresses(adresseIP, masqueCIDR,net_id,host_id);
-    	
-    	printf("Net ID: %s\n", net_id);
-    	printf("Host ID: %s\n\n", host_id);
-    	return 0;
+        printf("Adresse IP : %s\n", adresseIP);
+        // Déterminer la classe de l'adresse IP
+        printf("Classe de l'adresse IP : %c\n", determinerClasse(adresseIP));
+        // Déterminer si l'adresse IP est publique ou privée
+        printf("Type de l'adresse IP : %s\n", determinerType(adresseIP));
+
+        // Calculer l'adresse réseau et l'adresse hôte
+        calculerAdresses(adresseIP, masqueCIDR, net_id, host_id);
+
+        printf("Net ID: %s\n", net_id);
+        printf("Host ID: %s\n\n", host_id);
+        return 0;
     }
-    return 0;
 }
