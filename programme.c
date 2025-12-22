@@ -53,7 +53,7 @@ int programme() {
         return 0;
     }
     else {
-        printf("Adresse IP : %s\n", adresseIP);
+        printf("AdresseIP nettoyée : %s/%d\n",adresseIP,masqueCIDR);
         // Déterminer la classe de l'adresse IP
         printf("Classe de l'adresse IP : %c\n", determinerClasse(adresseIP));
         // Déterminer si l'adresse IP est publique ou privée
