@@ -43,7 +43,6 @@ int verifierEntree(const char *entree,char *adresse, int *masque) {
         return 1;
     }
     sprintf(adresse,"%d.%d.%d.%d",a,b,c,d);
-    printf("AdresseIP nettoyée : %s/%d\n",adresse,*masque);
     if (a == 0 && b == 0 && c == 0 && d == 0) {
         printf("L'adresse IP est nulle\n");
         return 1;
